@@ -41,6 +41,7 @@ Thumbs.db
 *.csv
 !example_output.csv
 *.log
+*.xlsx
 output/
 data/
 scraped_data/
