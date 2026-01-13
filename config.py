@@ -48,3 +48,14 @@ USER_AGENTS = [
 
 OUTPUT_FILE = 'event_planners_leads.csv'
 OUTPUT_FIELDS = ['name', 'email', 'phone', 'location', 'linkedin_profile_link']
+
+# -----------------------------------------------------------------------------
+# Hotel scraping settings (used by hotel_main.py / hotel_scrapers.py)
+# -----------------------------------------------------------------------------
+HOTEL_REQUEST_DELAY = 3
+HOTEL_TIMEOUT = 20
+HOTEL_MAX_RETRIES = 3
+HOTEL_MIN_DELAY = 2
+HOTEL_MAX_DELAY = 5
+HOTEL_DEFAULT_INPUT_FILE = 'hotel_urls.xlsx'
+HOTEL_DEFAULT_OUTPUT_FILE = 'hotel_data.xlsx'
